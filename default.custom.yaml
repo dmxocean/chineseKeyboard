@@ -1,0 +1,4 @@
+patch:
+  schema_list:
+    - schema: terra_pinyin # 汉字
+    - schema: lumen_pinyin # 拼音
